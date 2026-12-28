@@ -1,0 +1,7 @@
+body { max-width: 44em; margin: 1em; font-family: "Times New Roman", Times, serif; line-height: 1.35; color: #000; background: #fffff4; }
+h1, h2 { color: #800000; }
+h2 { font-size: 1.2em; }
+a { color: #0000ee; } a:visited { color: #551a8b; }
+dd { margin-bottom: .5em; }
+img { max-width: 100%; height: auto; }
+pre { overflow-x: auto; padding: .5em; background: #eeeedd; }
